@@ -24,6 +24,8 @@
       "media/xiaomi_band_pro-2026-11-07-12-35-13.png",
       "media/xiaomi_band_pro-2026-11-07-12-35-44.png",
       "media/xiaomi_band_pro-2026-11-07-12-58-45.png",
+      "media/xiaomi_band_pro-2026-11-22-15-25-48.png",
+      "media/xiaomi_band_pro-2026-11-22-15-25-52.png",
       "media/xiaomi_band_pro-2026-11-07-12-58-57.png",
       "media/xiaomi_band_pro-2026-11-07-12-59-07.png",
       "media/xiaomi_band_pro-2026-11-07-12-59-15.png",
@@ -63,10 +65,14 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "4.0.0-RC2",
-      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.0-RC2.rpk",
-      "versionCode": 23,
+      "version": "4.0.1",
+      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.1.rpk",
+      "versionCode": 24,
       "updatelogs": [
+        {
+          "version": "4.0.1",
+          "content": "1.增加每日刮刮乐\n2.优化软件性能"
+        },
         {
           "version": "4.0.0-RC2",
           "content": "1.优化软件性能\n2.适配一星干员与二星干员"
@@ -126,10 +132,14 @@
       ]
     },
     "xmb9p": {
-      "version": "4.0.0-RC2",
-      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.0-RC2.rpk",
-      "versionCode": 23,
+      "version": "4.0.1",
+      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.1.rpk",
+      "versionCode": 24,
       "updatelogs": [
+        {
+          "version": "4.0.1",
+          "content": "1.增加每日刮刮乐\n2.优化软件性能"
+        },
         {
           "version": "4.0.0-RC2",
           "content": "1.优化软件性能\n2.适配一星干员与二星干员"
@@ -189,10 +199,14 @@
       ]
     },
     "xmrw5": {
-      "version": "4.0.0-RC2",
-      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.0-RC2.rpk",
-      "versionCode": 23,
+      "version": "4.0.1",
+      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.1.rpk",
+      "versionCode": 24,
       "updatelogs": [
+        {
+          "version": "4.0.1",
+          "content": "1.增加每日刮刮乐\n2.优化软件性能"
+        },
         {
           "version": "4.0.0-RC2",
           "content": "1.优化软件性能\n2.适配一星干员与二星干员"
@@ -252,10 +266,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "4.0.0-RC2",
-      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.0-RC2.rpk",
-      "versionCode": 23,
+      "version": "4.0.1",
+      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.1.rpk",
+      "versionCode": 24,
       "updatelogs": [
+        {
+          "version": "4.0.1",
+          "content": "1.增加每日刮刮乐\n2.优化软件性能"
+        },
         {
           "version": "4.0.0-RC2",
           "content": "1.优化软件性能\n2.适配一星干员与二星干员"
@@ -315,10 +333,14 @@
       ]
     },
     "xmrw6": {
-      "version": "4.0.0-RC2",
-      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.0-RC2.rpk",
-      "versionCode": 23,
+      "version": "4.0.1",
+      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.1.rpk",
+      "versionCode": 24,
       "updatelogs": [
+        {
+          "version": "4.0.1",
+          "content": "1.增加每日刮刮乐\n2.优化软件性能"
+        },
         {
           "version": "4.0.0-RC2",
           "content": "1.优化软件性能\n2.适配一星干员与二星干员"
@@ -378,10 +400,14 @@
       ]
     },
     "xmws4xring": {
-      "version": "4.0.0-RC2",
-      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.0-RC2.rpk",
-      "versionCode": 23,
+      "version": "4.0.1",
+      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.1.rpk",
+      "versionCode": 24,
       "updatelogs": [
+        {
+          "version": "4.0.1",
+          "content": "1.增加每日刮刮乐\n2.优化软件性能"
+        },
         {
           "version": "4.0.0-RC2",
           "content": "1.优化软件性能\n2.适配一星干员与二星干员"
@@ -441,10 +467,14 @@
       ]
     },
     "xmws441": {
-      "version": "4.0.0-RC2",
-      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.0-RC2.rpk",
-      "versionCode": 23,
+      "version": "4.0.1",
+      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.1.rpk",
+      "versionCode": 24,
       "updatelogs": [
+        {
+          "version": "4.0.1",
+          "content": "1.增加每日刮刮乐\n2.优化软件性能"
+        },
         {
           "version": "4.0.0-RC2",
           "content": "1.优化软件性能\n2.适配一星干员与二星干员"
@@ -504,10 +534,14 @@
       ]
     },
     "xmws4": {
-      "version": "4.0.0-RC2",
-      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.0-RC2.rpk",
-      "versionCode": 23,
+      "version": "4.0.1",
+      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.1.rpk",
+      "versionCode": 24,
       "updatelogs": [
+        {
+          "version": "4.0.1",
+          "content": "1.增加每日刮刮乐\n2.优化软件性能"
+        },
         {
           "version": "4.0.0-RC2",
           "content": "1.优化软件性能\n2.适配一星干员与二星干员"
@@ -567,10 +601,14 @@
       ]
     },
     "xmws541": {
-      "version": "4.0.0-RC2",
-      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.0-RC2.rpk",
-      "versionCode": 23,
+      "version": "4.0.1",
+      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.1.rpk",
+      "versionCode": 24,
       "updatelogs": [
+        {
+          "version": "4.0.1",
+          "content": "1.增加每日刮刮乐\n2.优化软件性能"
+        },
         {
           "version": "4.0.0-RC2",
           "content": "1.优化软件性能\n2.适配一星干员与二星干员"
@@ -630,10 +668,14 @@
       ]
     },
     "xmws5": {
-      "version": "4.0.0-RC2",
-      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.0-RC2.rpk",
-      "versionCode": 23,
+      "version": "4.0.1",
+      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.1.rpk",
+      "versionCode": 24,
       "updatelogs": [
+        {
+          "version": "4.0.1",
+          "content": "1.增加每日刮刮乐\n2.优化软件性能"
+        },
         {
           "version": "4.0.0-RC2",
           "content": "1.优化软件性能\n2.适配一星干员与二星干员"
