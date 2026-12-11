@@ -775,6 +775,16 @@
       "version": "4.0.8",
       "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.8.rpk",
       "versionCode": 38
+    },
+    "xmb11nfc": {
+      "version": "4.0.8",
+      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.8-xmb11nfc.rpk",
+      "versionCode": 38
+    },
+    "xmb10nfc": {
+      "version": "4.0.8",
+      "file_name": "downloads/com.arknights.spoor.gacha.release.4.0.8-xmb11nfc.rpk",
+      "versionCode": 38
     }
   },
   "ext": {
