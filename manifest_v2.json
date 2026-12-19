@@ -39,14 +39,9 @@
       "icon": "snapchat-logo"
     },
     {
-      "title": "实机演示(B站)",
-      "url": "https://www.bilibili.com/video/BV1ayYA61EFa",
-      "icon": "threads-logo"
-    },
-    {
-      "title": "实机演示(抖音)",
-      "url": "https://v.douyin.com/pjNcVUrJFpM/",
-      "icon": "tiktok-logo"
+      "title": "罗德岛终端图标包",
+      "url": "https://abox.run/open?source=resv2&id=rhodesicons&provider=OfficialV2",
+      "icon": "barcode"
     }
   ],
   "downloads": {
