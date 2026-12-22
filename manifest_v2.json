@@ -29,19 +29,9 @@
   },
   "links": [
     {
-      "title": "购买链接",
-      "url": "https://afdian.com/item/871b8718bb3711f1bd455254001e7c00",
-      "icon": "barcode"
-    },
-    {
       "title": "QQ群领合成玉",
       "url": "https://qm.qq.com/q/KBffEzViU0",
       "icon": "snapchat-logo"
-    },
-    {
-      "title": "罗德岛终端图标包",
-      "url": "https://abox.run/open?source=resv2&id=rhodesicons&provider=OfficialV2",
-      "icon": "barcode"
     }
   ],
   "downloads": {
